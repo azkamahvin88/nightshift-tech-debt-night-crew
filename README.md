@@ -34,7 +34,8 @@ npm install
 npm test          # checkpoint/resume, ordering, blocker, gate + report tests
 npm run demo      # one short shift over demo issues (dry-run, no keys needed)
 npm start         # the real night shift: 60s ticks, runs until stopped
-npm run omega     # same crew hosted on Omega (@future-agi/omega-core)
+npm run omega     # crew agent spec on OmegaRuntime (@future-agi/omega-core)
+npm run omega:workflow  # Scout->Fixer->Gatekeeper as Omega tool steps, checkpointed
 ```
 
 Dry-run mode needs no API keys: Scout reads `data/tasks.json` (shaped like
@@ -75,8 +76,11 @@ Copy `.env.example` to `.env`:
   The crew spec is `omega.agent.json`; `src/omega-runner.mjs` registers
   Scout/Fixer/Gatekeeper as Omega tools on `@future-agi/omega-core`
   (with `@future-agi/omega-sdk` + `@future-agi/omega-memory` installed).
-  With no model connected it runs on Omega's built-in echo provider —
-  same tools, same checkpoint contract.
+  The workflow (`src/omega-workflow.mjs`, cookbook-39 pattern) needs no
+  model at all: Scout/Fixer/Gatekeeper are Omega tool steps, every
+  superstep checkpoints to `runs/omega-checkpoint.json`, and a restart
+  resumes without repeating finished nodes. The agent-spec runner uses
+  Omega's built-in echo provider until a real model is connected.
 
 ## Why a real team would leave this running
 

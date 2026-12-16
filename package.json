@@ -11,7 +11,8 @@
     "test": "node --test test/*.test.mjs",
     "demo": "NIGHTSHIFT_TICK_MS=400 NIGHTSHIFT_MAX_CYCLES=1 node src/index.mjs",
     "start": "node src/index.mjs",
-    "omega": "node src/omega-runner.mjs"
+    "omega": "node src/omega-runner.mjs",
+    "omega:workflow": "node src/omega-workflow.mjs"
   },
   "keywords": [],
   "author": "",

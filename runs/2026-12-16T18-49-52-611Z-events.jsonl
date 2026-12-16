@@ -1,0 +1,5 @@
+{"ts":"2026-12-16T18:49:52.612Z","agent":"crew","message":"Shift started. You sleep, the crew works."}
+{"ts":"2026-12-16T18:49:52.615Z","agent":"scout","message":"Cycle 1: 4 issues, 4 queued"}
+{"ts":"2026-12-16T18:49:52.616Z","agent":"fixer","message":"Working on: TODO comment older than 90 days (INFO)"}
+{"ts":"2026-12-16T18:50:52.621Z","agent":"gatekeeper","message":"Done + gate green: TODO comment older than 90 days"}
+{"ts":"2026-12-16T18:50:52.621Z","agent":"fixer","message":"Working on: Unused import in report module (MINOR)"}
