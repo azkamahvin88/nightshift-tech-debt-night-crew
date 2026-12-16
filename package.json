@@ -1,0 +1,29 @@
+{
+  "name": "nightshift-tech-debt-night-crew",
+  "version": "0.2.0",
+  "description": "Omega agent crew that clears SonarQube tech debt overnight: Scout reads issues, Fixer hands safe fixes to Tirion, Gatekeeper merges nothing until the SonarQube quality gate is green.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "NIGHTSHIFT_TICK_MS=400 NIGHTSHIFT_MAX_CYCLES=1 node src/index.mjs",
+    "start": "node src/index.mjs",
+    "omega": "node src/omega-runner.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": "false",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.4.2",
+    "@future-agi/omega-memory": "^1.4.2",
+    "@future-agi/omega-sdk": "^1.4.2"
+  }
+}
